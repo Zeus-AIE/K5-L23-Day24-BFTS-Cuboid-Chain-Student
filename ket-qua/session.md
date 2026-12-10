@@ -1,5 +1,18 @@
 # Phiên lab Day 24 · BFTS · Lớp 23A
 
+## Bộ v1 đã chốt cho QC5
+
+M1 chốt bộ đầu vào theo commit `842da9ae15b7e676f31dd0ee549cf3e68f4b1429`. Dùng các snapshot tại commit này để lấy mẫu QC5 và đối chiếu Gold. Mỗi phần có đúng 6 frame theo lịch và ID hộp duy nhất trong từng frame.
+
+| Snapshot vòng 2 sau K2 | Số hộp trong 50 m |
+| --- | ---: |
+| [L1](snapshots/r2_L1_K2.csv) | 73 |
+| [L2](snapshots/r2_L2_K2.csv) | 60 |
+| [L3](snapshots/r2_L3_K2.csv) | 53 |
+| [L4](snapshots/r2_L4_K2.csv) | 87 |
+| [L5](snapshots/r2_L5_K2.csv) | 77 |
+| **Tổng** | **350** |
+
 - **Bộ frame đã chốt:** BFTS dùng bộ 30 frame tự lấy mẫu từ 300 frame LiDAR trong Data-VF. Giữ nguyên thứ tự và phân bổ L1–L5 trong cả hai vòng.
 - **Ghi nhận của LC:** LC đã ghi nhận bộ 30 frame hiện tại của BFTS.
 - **SEED:** `20261210`. Sắp xếp sequence và tên BIN theo thứ tự tăng dần, đánh số frame từ 0 trong mỗi sequence, rồi dùng `random.Random(20261210).sample(frame_ids, 30)` với Python 3.11. Giữ nguyên thứ tự bốc mẫu, chia mỗi 6 frame lần lượt cho L1–L5.
