@@ -7,7 +7,7 @@
 
 | Phần việc | Tác giả | Task ID CVAT |
 | --- | --- | --- |
-| L1 | M1 | Chưa ghi |
+| L1 | M1 | `1` trên CVAT local của M1 (cổng 8088) |
 | L2 | M2 | Chưa ghi |
 | L3 | M3 | Chưa ghi |
 | L4 | M4 | Chưa ghi |
