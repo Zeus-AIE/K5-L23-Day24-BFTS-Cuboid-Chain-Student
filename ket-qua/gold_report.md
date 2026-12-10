@@ -21,10 +21,13 @@ Khóa tại commit `842da9ae15b7e676f31dd0ee549cf3e68f4b1429` (cùng bộ snapsh
 | --- | --- | --- | --- |
 | F1 theo lớp (BEV-IoU ≥ 0,50, trung bình theo số hộp Gold) | F1 ≥ 0,85 (15 điểm) | *Chờ Coach chiếu* | Cặp BEV-IoU 0,50–<0,70 ghi riêng E7 |
 | Ca ngược đầu (góc lệch > 90°) | 0 ca (4 điểm) | *Chờ Coach chiếu* | 1 ca: 3đ, 2 ca: 1đ, ≥3 ca: 0đ |
-| Sai số đáy trung bình | ≤ 0,20 m (cùng kích thước: 4 điểm) | *Chờ Coach chiếu* | Vòng 2 có 6 ca nghi E2 chờ phân xử thiếu điểm nền |
-| Sai số kích thước trung bình (max rel error L/W/H) | ≤ 15% | *Chờ Coach chiếu* | Vòng 2 còn 0 cờ `R_SIZE` trên cả 5 phần việc |
+| Sai số đáy trung bình | ≤ 0,20 m (cùng kích thước: 4 điểm) | *Chờ Coach chiếu* | Bộ v1 khóa còn 6 cờ `R_DAY` nghi E2 chờ phân xử thiếu điểm nền |
+| Sai số kích thước trung bình (max rel error L/W/H) | ≤ 15% | *Chờ Coach chiếu* | Bộ v1 khóa còn 2 cờ `R_SIZE` ở L1 (`55`, `40`); L2–L5 có 0 cờ `R_SIZE` |
 
 ## 3. Nhận xét dự kiến và rủi ro chính trước khi mở Gold
 
-- **Điểm mạnh:** Toàn bộ 5 phần việc đã qua đủ 2 vòng kiểm chéo `T → K1 → K2` (đổi chỗ K1/K2 ở vòng 2); các lỗi nặng Vòng 1 (`4` ca `E1 nặng` ngược đầu 180°, `6` ca `E5 nặng` ≤30 m) đã được sửa ở vòng 1–2; số cờ `R_AXIS` và `R_SIZE` trên bộ v1 khóa giảm về `0`.
-- **Rủi ro cần theo dõi khi mở Gold:** 6 ca nghi `E2` đang chờ phân xử (vật bị cây/lan can che chân bánh) có thể ảnh hưởng sai số đáy trung bình nếu điểm nền thực tế chênh lớn hơn 0,20 m; các ca `R_CENTER` còn mở trên mặt xe quay về LiDAR cần đối chiếu tỷ lệ cặp có BEV-IoU nằm trong dải `0,50–0,70` (E7).
+- **Điểm mạnh:** Toàn bộ 5 phần việc đã qua đủ 2 vòng kiểm chéo `T → K1 → K2` (đổi chỗ K1/K2 ở vòng 2); số lỗi audit giảm **77,2%** (`92 → 21` dòng `luot=2, 3`), tổng cờ trên bộ v1 khóa còn **97 cờ / 350 hộp** (`86 R_CENTER`, `6 R_DAY`, `3 R_AXIS` trên L1, `2 R_SIZE` trên L1, `0 R_PTS`, `0 R_DUPLICATE`).
+- **Rủi ro đã nhận diện từ nghiệm thu QC 5 (quyết định `REWORK`):**
+  1. **Trong mẫu 60 cuboid ([qc5.csv](qc5.csv)):** có `1` lỗi `E4 nặng` (`QC48` `L4/s04f59/4107`: hộp `Car` trùm lên `Cyclist` + người đi bộ), `1` lỗi `E4 chính` (`QC04` `L1/s05f43/14`: xe tải thùng xanh gán `Car` và ngắn thùng), và `2` lỗi `E3 chính` (`QC07` `L1/s05f07/40` `w=3,16 m`, `QC09` `L1/s05f00/55` `w=3,11 m`).
+  2. **Trong quét frame ([qc5-frames.csv](qc5-frames.csv)):** có `2` lỗi `E5 nặng` ở ≤30 m (`F01` `L1/s05f07` `Cyclist` tại `26,1 m`; `F06a` `L5/s04f18` `Cyclist` tại `28,0 m`) và `1` lỗi `E5 chính` (`F06b` `L5/s04f18` `Car` tại `44,2 m`) sẽ làm giảm trực tiếp Recall/F1 khi so Gold.
+  3. **Hình học còn mở:** `6` ca nghi `E2` chờ phân xử thiếu điểm nền dưới xe có thể ảnh hưởng sai số đáy trung bình nếu lệch >0,20 m, và `86` ca `R_CENTER` cần đối chiếu tỷ lệ cặp có BEV-IoU trong dải `0,50–<0,70` (E7).

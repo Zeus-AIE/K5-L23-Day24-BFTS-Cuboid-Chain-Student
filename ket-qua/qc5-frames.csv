@@ -1,7 +1,8 @@
 lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
-L1,s05f07,F01,chua_quet_du,,,,,,Chua quet het frame de tim E5.,M1,,
-L2,s03f25,F02,chua_quet_du,,,,,,Chua quet het frame de tim E5.,M1,,
-L3,s01f29,F03,chua_quet_du,,,,,,Chua quet het frame de tim E5.,M1,,
-L4,s05f17,F04,chua_quet_du,,,,,,Chua quet het frame de tim E5.,M1,,
-L5,s03f52,F05,chua_quet_du,,,,,,Chua quet het frame de tim E5.,M1,,
-L5,s04f18,F06,chua_quet_du,,,,,,Da doi chieu rieng xe hai banh trong cam09 voi cum diem 12 m. Snapshot co hop r1-L5-K2-cyclist-01; chua quet het frame.,M1,,
+L1,s05f07,F01,co_e5,Cyclist,26.1,E5,nang,R-BFTS-02,"cam05, cam06 + BEV: 1 nguoi dap xe sau dai cay o lan xe dap tai (25.6; 5.2) m, 30 diem LiDAR (0.4x0.7 m, z=[-2.23,-0.50]).",M1,,Da quet du 7 camera + BEV 50 m (19 hop v1). Phat hien 1 E5 nang <=30 m chua co hop.
+L2,s03f25,F02,da_quet,,,,,,cam01-cam09 + BEV 50 m (4 hop v1): cac xe dap vang/xanh tren via he sau rao o cam07/cam08 la xe dung khong nguoi lai.,M1,,Da quet du 7 camera + BEV 50 m. Khong phat hien vat bo sot E5 trong 50 m.
+L3,s01f29,F03,da_quet,,,,,,cam01-cam09 + BEV 50 m (10 hop v1): toan bo xe trong 2 chieu duong va lan doi dien trong 50 m deu da co hop.,M1,,Da quet du 7 camera + BEV 50 m. Khong phat hien vat bo sot E5 trong 50 m.
+L4,s05f17,F04,da_quet,,,,,,cam01-cam09 + BEV 50 m (14 hop v1): toan bo xe con va xe tai trong 50 m deu da duoc bao hop.,M1,,Da quet du 7 camera + BEV 50 m. Khong phat hien vat bo sot E5 trong 50 m.
+L5,s03f52,F05,da_quet,,,,,,cam01-cam09 + BEV 50 m (9 hop v1 da gom r1-L5-K1-251): khong ghi nhan them vat the bo sot trong 50 m.,M1,,Da quet du 7 camera + BEV 50 m. Khong phat hien vat bo sot E5 trong 50 m.
+L5,s04f18,F06a,co_e5,Cyclist,28.0,E5,nang,R-BFTS-02,"cam05, cam09 + BEV: 1 nguoi doi mu hong di xe may sau rao vang tai (19.8; 19.8) m, 32 diem LiDAR (0.6x1.0 m), ngoai hop r1-L5-K2-cyclist-01 o 12 m.",M1,,Da quet du 7 camera + BEV 50 m (22 hop v1). Phat hien 1 E5 nang <=30 m chua co hop.
+L5,s04f18,F06b,co_e5,Car,44.2,E5,chinh,R-BFTS-02,"cam01, cam06 + BEV: 1 xe van trang tai (25.7; -35.9) m, 34 diem LiDAR, nam trong ban kinh 50 m nhung chua co hop.",M1,,Da quet du 7 camera + BEV 50 m (22 hop v1). Phat hien 1 E5 chinh >30-50 m chua co hop.

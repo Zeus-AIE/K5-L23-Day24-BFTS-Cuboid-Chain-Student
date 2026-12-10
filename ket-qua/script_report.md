@@ -72,7 +72,44 @@ Sau lượt tác giả L1, snapshot `r1_L1_T.csv` có **85 hộp và 38 cờ**, 
 
 - **Luật ưu tiên hành động mạnh ở Cổng QC Vòng 2:** `R_DAY`, `R_SIZE`, `R_AXIS`, `R_PTS`, `R_DUPLICATE` — mọi cờ ở nhóm luật này bắt buộc xác minh trực tiếp trên Side/Front/Top và camera trước khi chuyền lượt.
 - **Cách dùng `R_CENTER` ở Vòng 2:** Dùng để sàng lọc ca lệch tâm rõ (đặc biệt khi thấy đủ biên vật trên Top), nhưng không dời tâm cơ học theo trung điểm nếu góc quét LiDAR chỉ lộ một mặt xe — ghi rõ lý do giữ lại vào cột `ghi_chu` và `co_bi_script_co` của `audit_log_r2.csv`.
-- **Đo lại Vòng 2:** Sau khi đủ 10 snapshot `_T/_K1` và `audit_log_r2.csv`, chạy lại `scripts/script_eval.py --round 2 --schedule ket-qua/schedule_r2.csv` để đối chiếu recall/precision trước và sau khi áp dụng cổng QC.
+- **Đo lại Vòng 2:** Đã chạy lại `scripts/script_eval.py --round 2 --schedule ket-qua/schedule_r2.csv` trên đủ 10 snapshot `_T/_K1` và `audit_log_r2.csv` (kết quả chi tiết ở mục dưới).
+
+## Đo với audit · Vòng 2
+
+Đo bằng `scripts/script_eval.py` trên đầy đủ **10 snapshot trước lượt kiểm Vòng 2** (`r2_L1..L5_T.csv` cho lượt 2 và `r2_L1..L5_K1.csv` cho lượt 3) so với `ket-qua/audit_log_r2.csv` (**21 dòng lỗi lượt kiểm K1/K2**, nguồn JSON: [script_eval_r2.json](script_eval_r2.json)). *(Ghi chú: `audit_log_r2.csv` giữ đúng 21 dòng lượt kiểm K1/K2 ở `luot=2, 3` để khớp chuẩn đối chiếu của `script_eval.py`; ca tác giả tự sửa `L2/s01f55/9513` ở `luot=1` được lưu riêng tại [audit/r2_L2_T.csv](audit/r2_L2_T.csv) và [audit/r2_L2_T_qc.md](audit/r2_L2_T_qc.md).)*
+
+- **Tổng hợp Vòng 2:** `21` lỗi đối chiếu được với snapshot (`0` lỗi ngoài mẫu), `206` cờ duy nhất, `3` cờ khớp audit (`r2_L2_T.csv · s01f55 · 9677` `R_DAY/E2`, `r2_L2_T.csv · s05f38 · 9684` `R_SIZE/E3`, `r2_L3_K1.csv · s02f24 · 7963` `R_DAY/E2`).
+  - **Recall tổng:** `3/21 = 0,143` (**14,3%**).
+  - **Precision tối thiểu tổng:** `3/206 = 0,015` (**1,5%**) — đây là cận dưới vì `179/206` cờ là `R_CENTER` do quét 1 mặt xe (nhiều ca đã được giữ có căn cứ sau khi soi camera/BEV).
+
+### Kết quả theo mã lỗi · Vòng 2 (kèm tử số / mẫu số)
+
+| Mã lỗi | Lỗi audit đối chiếu được | Số cờ | Khớp | Recall | Precision tối thiểu | Ghi chú & lý do `null` |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| `E1` | 2 | 6 | 0 | `0/2` (`0,000`) | `0/6` (`0,000`) | Hai ca thật (`8030`, `2586`) đều là ngược đầu 180° nên đồng trục với cụm điểm, bắt qua camera |
+| `E2` | 2 | 16 | 2 | `2/2` (`1,000`) | `2/16` (`0,125`) | Bắt trọn 2/2 ca đáy xác nhận sửa (`9677`, `7963`); các cờ còn lại chủ yếu là ca cây che nền chờ phân xử |
+| `E3` | 1 | 5 | 1 | `1/1` (`1,000`) | `1/5` (`0,200`) | Bắt trúng ca `s05f38/9684` vượt bề rộng chuẩn |
+| `E6` | 1 | 0 | 0 | `0/1` (`0,000`) | `null` (`0/0`) | Mẫu số bằng 0: `R_PTS`/`R_DUPLICATE` ra 0 cờ vì hộp ma `9508` nằm trong tán cây nên có ≥5 điểm |
+| `E7` | 0 | 179 | 0 | `null` (`0/0`) | `0/179` (`0,000`) | Mẫu số recall bằng 0: không có lỗi E7 mới trong audit vòng 2; 179 cờ đều do LiDAR chỉ quét dày một mặt xe |
+| `E8` | 15 | 0 | 0 | `0/15` (`0,000`) | `null` (`0/0`) | Mẫu số precision bằng 0: `checks.py` không đọc ảnh camera nên không gắn cờ che khuất |
+| **Tổng** | **21** | **206** | **3** | **`3/21` (`0,143`)** | **`3/206` (`0,015`)** | Không có `E4`, `E5` trong audit vòng 2 |
+
+### Kết quả theo từng luật · Vòng 2 (6 luật)
+
+| Luật | Mã lỗi | Số cờ | Khớp audit | Precision tối thiểu | Nhận xét hiệu quả Vòng 2 |
+| --- | --- | ---: | ---: | ---: | --- |
+| `R_DAY` | `E2` | 16 | 2 | `2/16` (`0,125`) | Recall `2/2 = 100,0%`; số cờ giảm mạnh từ 54 xuống 16 nhờ tác giả căn đáy trước khi chuyền |
+| `R_SIZE` | `E3` | 5 | 1 | `1/5` (`0,200`) | Recall `1/1 = 100,0%`; số cờ giảm từ 14 xuống 5 |
+| `R_AXIS` | `E1` | 6 | 0 | `0/6` (`0,000`) | Số cờ giảm từ 14 xuống 6; không phát hiện được ca ngược đầu 180° thuần túy nếu không xem camera |
+| `R_CENTER` | `E7` | 179 | 0 | `0/179` (`0,000`) | Chiếm **86,9% tổng số cờ** (`179/206`) do quét LiDAR một mặt xe |
+| `R_PTS` | `E6` | 0 | 0 | `null` (`0/0`) | Mẫu số bằng 0: không còn hộp <5 điểm trên các bản trước lượt kiểm |
+| `R_DUPLICATE` | `E6` | 0 | 0 | `null` (`0/0`) | Mẫu số bằng 0: không còn hộp trùng lắp trong vòng 2 |
+
+### So sánh Vòng 1 vs Vòng 2
+
+- Nhờ áp dụng guideline v1 và cổng QC `checks.py` trước khi chuyền lượt, tổng số lỗi kiểm chéo trên `audit_log` giảm **77,2%** (từ **92** dòng ở Vòng 1 xuống **21** dòng ở Vòng 2, trong đó `15/21` dòng Vòng 2 là bật bổ sung cờ che khuất `E8`), đồng thời lỗi còn tồn sau K1 giảm từ **17** xuống **4** (`audit_report_r1.json` → `audit_report_r2.json`).
+- Tổng số cờ trên 10 snapshot trước lượt kiểm giảm **28,7%** (từ **289** xuống **206** cờ); các luật ưu tiên hành động mạnh giảm sâu: `R_DAY` **−70,4%** (54 → 16), `R_SIZE` **−64,3%** (14 → 5), `R_AXIS` **−57,1%** (14 → 6).
+- Hai luật `R_DAY` và `R_SIZE` đạt **100% recall** (`2/2` và `1/1`) đối với các lỗi hình học tương ứng còn sót lại ở Vòng 2, trong khi `R_CENTER` tiếp tục chiếm đa số cờ nhầm (`179/206 = 86,9%`) nên đã được hướng dẫn giữ nguyên hình học khi thiếu biên mặt sau.
 
 Để chạy lại bộ kiểm tra toàn bộ hồ sơ hiện có, chạy từ thư mục gốc repo. Công cụ ghi cờ và báo cáo máy vào `local/bfts_review/`, rồi chạy checkpoint nộp bài. Khi một vòng có đủ snapshot và audit, công cụ tính thêm bảng precision/recall và báo cáo audit của vòng đó.
 
