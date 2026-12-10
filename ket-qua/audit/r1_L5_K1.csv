@@ -1,0 +1,9 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L5,s01f03,2606,Car,M5,M1,2,E4,chinh,co,T,"Cam01 và cam06 thấy cabin và thùng hàng. Đã đổi Car sang Truck."
+1,L5,s01f03,2606,Car,M5,M1,2,E1,nang,co,T,"Trên cam06 đầu cabin ở trái nhưng mũi hộp chỉ về thùng hàng bên phải. Đã xoay 180 độ."
+1,L5,s01f03,2606,Car,M5,M1,2,E8,nhe,co,T,"Cam01 và cam06 thấy cột và xe con che phần dưới của xe tải. Đã bật occluded."
+1,L5,s03f52,2534,Car,M5,M1,2,E8,nhe,co,PL,"Cam05 và cam06 chỉ thấy nóc xe. Dải cây che phần lớn thân. Đã bật occluded."
+1,L5,s03f52,,Cyclist,M5,M1,2,E5,nang,co,PL,"Cam01 và cam07 thấy người mặc áo trắng đang lái xe sau lan can. Cụm LiDAR ở khoảng 9,6 m. Đã thêm hộp r1-L5-K1-251."
+1,L5,s05f03,,Truck,M5,M1,2,E5,nang,co,PL,"Cam09 thấy trực diện cabin xe tải xanh. Cam05 và LiDAR xác nhận xe trong khoảng 9,3 m. Đã thêm hộp r1-L5-K1-252."
+1,L5,s05f50,2599,Car,M5,M1,2,E1,nang,co,PL,"Trên cam09 đầu xe trắng ở trái và đuôi ở phải. Mũi hộp ban đầu chỉ về đuôi. Đã xoay 180 độ."
+1,L5,s05f50,2599,Car,M5,M1,2,E8,nhe,co,PL,"Cam05 bị hàng cây che. Cam09 thấy cột che phần giữa thân xe. Đã bật occluded."
