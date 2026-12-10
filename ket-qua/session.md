@@ -10,6 +10,6 @@
 | --------- | ------- | --------------------------------------- |
 | L1        | M1      | `1` trên CVAT local của M1 (cổng 8088)  |
 | L2        | M2      | `43` trên CVAT local của M2 (cổng 8080) |
-| L3        | M3      | Chưa ghi                                |
+| L3        | M3      | `53` trên CVAT local (cổng 8080)        |
 | L4        | M4      | Chưa ghi                                |
 | L5        | M5      | Chưa ghi                                |
