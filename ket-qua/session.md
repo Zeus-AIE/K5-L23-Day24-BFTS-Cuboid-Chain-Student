@@ -1,14 +1,15 @@
 # Phiên lab Day 24 · BFTS · Lớp 23A
 
-- **Nguồn danh sách:** Nhóm tự lấy mẫu 30 frame từ 300 frame LiDAR trong Data-VF để thực hành.
+- **Bộ frame đã chốt:** BFTS dùng bộ 30 frame tự lấy mẫu từ 300 frame LiDAR trong Data-VF. Giữ nguyên thứ tự và phân bổ L1–L5 trong cả hai vòng.
+- **Ghi nhận của LC:** LC đã ghi nhận bộ 30 frame hiện tại của BFTS.
 - **SEED:** `20261210`. Sắp xếp sequence và tên BIN theo thứ tự tăng dần, đánh số frame từ 0 trong mỗi sequence, rồi dùng `random.Random(20261210).sample(frame_ids, 30)` với Python 3.11. Giữ nguyên thứ tự bốc mẫu, chia mỗi 6 frame lần lượt cho L1–L5.
 - **SHA256 danh sách frame:** `7b36908545a9e275651f65efe569a45ef5454aa8bdbb8a8e197917e23c16e3b8` (UTF-8, một mã mỗi dòng, kết thúc bằng LF).
 - **Phân vai:** Xem [TEAM](../TEAM.md) và [lịch vòng 1](schedule.csv). [Lịch vòng 2](schedule_r2.csv) giữ nguyên tác giả và frame, đổi chỗ K1/K2.
 
-| Phần việc | Tác giả | Task ID CVAT |
-| --- | --- | --- |
-| L1 | M1 | `1` trên CVAT local của M1 (cổng 8088) |
-| L2 | M2 | Chưa ghi |
-| L3 | M3 | 53 |
-| L4 | M4 | Chưa ghi |
-| L5 | M5 | Chưa ghi |
+| Phần việc | Tác giả | Task ID CVAT                            |
+| --------- | ------- | --------------------------------------- |
+| L1        | M1      | `1` trên CVAT local của M1 (cổng 8088)  |
+| L2        | M2      | `43` trên CVAT local của M2 (cổng 8080) |
+| L3        | M3      | Chưa ghi                                |
+| L4        | M4      | Chưa ghi                                |
+| L5        | M5      | Chưa ghi                                |
