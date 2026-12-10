@@ -1,0 +1,4 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L5,s04f16,2549,Car,M5,M2,2,E8,nhe,co,T,Cam05 và cam06 thấy lan can che bánh và thân dưới SUV đen.,khong
+2,L5,s04f18,2562,Car,M5,M2,2,E8,nhe,co,T,Cam05 và cam06 thấy lan can che bánh và thân dưới xe đen.,khong
+2,L5,s04f18,2571,Car,M5,M2,2,E8,nhe,co,T,Cam05 và cam06 thấy lan can che phần dưới sedan sáng màu.,khong
