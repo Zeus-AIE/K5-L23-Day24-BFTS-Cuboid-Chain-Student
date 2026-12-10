@@ -1,0 +1,5 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s02f15,78,Car,M1,M3,2,E8,nhe,co,PL,Cam06 thấy lan can che bánh và thân dưới sedan đen; cam01 thấy cùng dãy lan can bên làn đối diện. Bật occluded.,khong
+2,L1,s03f07,61,Car,M1,M3,2,E8,nhe,co,PL,Cam05 và cam09 thấy sedan bạc phía trước che một phần đầu xe màu tối. Bật occluded.,khong
+2,L1,s03f07,65,Car,M1,M3,2,E8,nhe,co,PL,Cam01 và cam03 thấy xe tải nhỏ và sedan gần camera che phần thân xe đỏ. Bật occluded.,khong
+2,L1,s05f07,26,Car,M1,M3,2,E8,nhe,co,K1,"Cam05 và cam09 thấy dải cây che phần dưới SUV màu tối. Bật lại occluded, cờ đã có ở r1_L1_T và bị tắt ở r1_L1_K1.",khong
