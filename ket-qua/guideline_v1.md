@@ -27,3 +27,15 @@
 | `CR-04` | `[R-BFTS-05]` | Làm rõ dấu hiệu van chở hàng (hông kín không cửa sổ / biển vận tải) là `Truck` | Vòng 1 có 4 lỗi `E4 chính` (`L1/s03f07/64`, `s05f43/9772`, `s05f07/40`, `L5/s01f03/2606`) |
 | `CR-05` | `[R-BFTS-06]` | Tách tiêu chí tâm & kích thước thành Rule ID riêng, nối với `R_CENTER`/`R_SIZE` | Vòng 1 có 4 `E7 chính` (lệch tới 5,57 m) và 20 `E3 chính`; `R_CENTER` nhiều nhất ở `checks.py` |
 | `CR-06` | `[R-BFTS-02]` | Thêm bước quét camera+LiDAR ≤30 m ở lượt T và rà `R_PTS`/`R_DUPLICATE` | Vòng 1 có 19 `E6 chính` (hộp ma) và 8 `E5` (6 `E5 nặng` ≤30 m) |
+
+## Rà soát của M1 trước khi chốt v1
+
+M1 thống nhất đề xuất áp dụng cả 6 CR với các điểm làm rõ dưới đây. Bảng CR giữ trạng thái chờ duyệt để Coach/LC xác nhận theo [đề lab](../docs/lab-day24.html). M2 dùng kết quả duyệt chính thức để chốt bản v1.
+
+- **CR-01 và CR-02:** Đối chiếu hai camera khi có góc nhìn hữu ích. Dùng dấu hiệu đầu/đuôi trên ảnh để xác nhận yaw. Nếu ảnh bị che hoặc chưa phân biệt được, ghi ca cần phân xử.
+- **CR-03:** Dùng 0,20 m làm mục tiêu khi xác định được nền tại vị trí xe. Ngưỡng ghi E2 vẫn là sai lệch trên 0,30 m.
+- **CR-04:** Biển quảng cáo chỉ là dấu hiệu phụ. Phân Car/Truck dựa vào cấu hình thân xe và bằng chứng về khoang hàng hoặc khoang hành khách.
+- **CR-05:** Dùng `R_CENTER` và `R_SIZE` để chọn ca cần kiểm. Chỉ dời tâm hoặc sửa kích thước khi thấy đủ biên vật. BEV-IoU cần hộp tham chiếu, nên chỉ tính khi có dữ liệu đối chiếu.
+- **CR-06:** Ưu tiên quét vùng ≤30 m, tiếp tục kiểm đến 50 m theo phạm vi lab. Chỉ xóa hộp khi xác nhận là hộp ma hoặc là bản trùng của cùng vật.
+
+**Ca L5/s03f52/2534.** M1 xem lại cam05, cam06 và lát cắt LiDAR. Dải cây che thân dưới và mặt đường ngay dưới xe. Đáy hộp ở khoảng −1,78 m, còn mức −1,06 m là ước lượng từ các điểm xung quanh. Giữ hình học và `occluded=1`, chuyển ca cho nhóm phân xử. Khoản chênh 0,72 m chưa đủ để xác nhận E2. Trong 20 dòng E2 của audit vòng 1 có dòng nghi vấn này.
