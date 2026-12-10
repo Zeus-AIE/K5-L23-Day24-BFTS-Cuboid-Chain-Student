@@ -1,0 +1,2 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L2,s01f55,9513,Cyclist,M2,M2,1,E2,chinh,co,T,"Lát cắt LiDAR cho thấy dải nền sát vật khoảng -1,44 m. Nâng đáy từ -1,74 m đến -1,44 m, giữ mặt trên và giữ đủ 148 điểm trong hộp. Ca sát ngưỡng E2.",co
