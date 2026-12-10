@@ -1,0 +1,93 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s02f15,83,Cyclist,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) không có vật thật tương ứng ở 30.7m; đã xóa
+1,L1,s02f15,86,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 26.2m; đã xóa
+1,L1,s02f15,87,Pedestrian,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 36.7m; đã xóa
+1,L1,s02f15,88,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 29.7m; đã xóa
+1,L1,s02f15,74,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.29m trên nền); đã hạ chạm nền
+1,L1,s02f15,74,Car,M1,M2,2,E3,chinh,co,T,Hộp chật cắt thân xe (lệch 21.8%); đã nới ôm cụm điểm
+1,L1,s02f15,77,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.27m trên nền); đã hạ chạm nền
+1,L1,s02f15,77,Car,M1,M2,2,E3,chinh,co,T,Hộp chật cắt thân xe (lệch 28.3%); đã nới ôm cụm điểm
+1,L1,s02f15,78,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.25m trên nền); đã hạ chạm nền
+1,L1,s02f15,78,Car,M1,M2,2,E3,chinh,co,T,Hộp chật cắt thân xe (lệch 19.3%); đã nới ôm cụm điểm
+1,L1,s02f15,81,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.39m trên nền); đã hạ chạm nền
+1,L1,s02f15,81,Car,M1,M2,2,E3,chinh,co,T,Hộp chật cắt thân xe (lệch 30.8%); đã nới ôm cụm điểm
+1,L1,s03f07,67,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 17.0m; đã xóa
+1,L1,s03f07,68,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 8.7m; đã xóa
+1,L1,s03f07,61,Car,M1,M2,2,E1,nang,co,T,Top + camera: mũi tên quay ngược 180 độ về đuôi xe; đã xoay lại đầu xe
+1,L1,s03f07,63,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lún dưới mặt đường (~0.18m); đã nâng chạm nền
+1,L1,s03f07,65,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lún dưới mặt đường (~0.20m); đã nâng chạm nền
+1,L1,s03f07,66,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lún nhẹ dưới mặt đường (~0.09m); đã nâng chạm nền
+1,L1,s03f07,69,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.22m trên nền); đã hạ chạm nền
+1,L1,s03f07,70,Cyclist,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.33m trên nền); đã hạ chạm nền
+1,L1,s03f34,18,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 29.2m; đã xóa
+1,L1,s03f34,20,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 27.2m; đã xóa
+1,L1,s03f34,21,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 34.3m; đã xóa
+1,L1,s03f34,22,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 24.8m; đã xóa
+1,L1,s05f00,50,Cyclist,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 22.7m; đã xóa
+1,L1,s05f00,52,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 30.9m; đã xóa
+1,L1,s05f00,54,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 10.9m; đã xóa
+1,L1,s05f00,43,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.21m trên nền); đã hạ chạm nền
+1,L1,s05f00,43,Car,M1,M2,2,E3,chinh,co,T,Hộp chật cắt thân xe (lệch 19.6%); đã nới ôm cụm điểm
+1,L1,s05f00,47,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.40m trên nền); đã hạ chạm nền
+1,L1,s05f00,47,Car,M1,M2,2,E3,chinh,co,T,Hộp chật (lệch 25.2%); đã nới ôm cụm điểm
+1,L1,s05f00,55,Truck,M1,M2,2,E3,chinh,co,T,Hộp Truck chật cắt thân xe tải (lệch 80.3%); đã nới khớp thùng xe
+1,L1,s05f07,39,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa ở rìa 50.0m; đã xóa
+1,L1,s05f07,40,Truck,M1,M2,2,E4,chinh,co,T,Camera: xe tải nhưng gán nhầm Car; đã đổi sang Truck
+1,L1,s05f07,40,Truck,M1,M2,2,E1,nang,co,T,Top + camera: hướng đầu xe ngược 180 độ; đã xoay lại
+1,L1,s05f07,40,Truck,M1,M2,2,E3,chinh,co,T,Kích thước xe tải thiếu nhiều (lệch 101.8%); đã nới khớp thân xe
+1,L1,s05f07,26,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.45m trên nền); đã hạ chạm nền
+1,L1,s05f07,26,Car,M1,M2,2,E3,chinh,co,T,Hộp chật (lệch 26.6%); đã nới ôm cụm điểm
+1,L1,s05f07,32,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.31m trên nền); đã hạ chạm nền
+1,L1,s05f07,33,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.29m trên nền); đã hạ chạm nền
+1,L1,s05f07,36,Car,M1,M2,2,E3,chinh,co,T,Hộp chật (lệch 39.3%); đã nới ôm cụm điểm
+1,L1,s05f07,,Cyclist,M1,M2,2,E5,nang,co,T,Sót Cyclist ở (-10.9; 3.2) cách 11.4m (<=30m); đã thêm hộp mới (ID xuất: r1-L1-K1-9770)
+1,L1,s05f43,5,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.39m trên nền); đã hạ chạm nền
+1,L1,s05f43,6,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.27m trên nền); đã hạ chạm nền
+1,L1,s05f43,10,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.38m trên nền); đã hạ chạm nền
+1,L1,s05f43,14,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.28m trên nền); đã hạ chạm nền
+1,L1,s05f43,,Car,M1,M2,2,E5,nang,co,T,Sót Car ở (3.8; 10.6) cách 11.3m (<=30m); đã thêm hộp mới (ID xuất: r1-L1-K1-9772)
+1,L1,s02f15,71,Car,M1,M3,3,E8,nhe,co,PL,Cam05 và cam09 thấy lan can che phần dưới xe trắng. Bật occluded.
+1,L1,s02f15,74,Car,M1,M3,3,E8,nhe,co,PL,Cam05 và cam09 thấy lan can che bánh và thân dưới sedan đen. Bật occluded.
+1,L1,s02f15,75,Car,M1,M3,3,E8,nhe,co,PL,Cam01 và cam03 thấy lan can che bánh và cản dưới xe Volvo. Bật occluded.
+1,L1,s02f15,77,Car,M1,M3,3,E8,nhe,co,PL,Cam01 và cam03 thấy sedan phía trước và lan can che một phần xe Porsche. Bật occluded.
+1,L1,s03f07,64,Car,M1,M3,3,E4,chinh,co,PL,Cam01 và cam03 cho thấy van chở hàng với biển quảng cáo dịch vụ vận chuyển trên cửa khoang hàng. Đổi Car sang Truck.
+1,L1,s03f07,64,Car,M1,M3,3,E8,nhe,co,PL,"Cam01, cam03 và cam06 thấy xe đen phía trước che góc sau bên trái của van. Bật occluded."
+1,L1,s05f43,r1-L1-K1-9772,Car,M1,M3,3,E4,chinh,co,K1,"Cam05 và cam09 thấy van trắng có khoang hàng kín với hông liền, không có dãy cửa kính hành khách. Đổi Car sang Truck."
+1,L2,s03f25,9523,Car,M2,M3,2,E6,chinh,co,PL,"Đối chiếu lại r0, T và K1. Hộp tâm cách gốc LiDAR 0,47 m bao vùng xe mang cảm biến. ID này đã được xóa trong K1."
+1,L2,s03f38,9556,Car,M2,M3,2,E6,chinh,co,PL,"Đối chiếu lại r0, T và K1. Hộp tâm cách gốc LiDAR 0,42 m bao vùng xe mang cảm biến. ID này đã được xóa trong K1."
+1,L2,s04f05,9589,Car,M2,M4,3,E3,chinh,co,PL,"Đối chiếu lại snapshot K1/K2 với ảnh camera và LiDAR Data-VF: K2 chỉnh cao 1,76 → 2,20 m; 294 → 373 điểm."
+1,L2,s04f05,9594,Car,M2,M4,3,E3,chinh,co,PL,"Đối chiếu lại snapshot K1/K2 với ảnh camera và LiDAR Data-VF: K2 chỉnh cao 1,59 → 1,91 m; 4.733 → 6.587 điểm."
+1,L2,s04f33,9620,Car,M2,M4,3,E3,chinh,co,PL,"Đối chiếu lại snapshot K1/K2 với ảnh camera và LiDAR Data-VF: K2 chỉnh dài 4,48 → 5,44 m; 1.250 → 1.360 điểm."
+1,L2,s04f33,9682,Car,M2,M4,3,E3,chinh,co,T,"Đối chiếu lại snapshot K1/K2 với ảnh camera và LiDAR Data-VF: K2 chỉnh cao 1,55 → 2,20 m; 160 → 212 điểm."
+1,L2,s05f38,9641,Car,M2,M4,3,E3,chinh,co,PL,"Đối chiếu lại snapshot K1/K2 với ảnh camera và LiDAR Data-VF: K2 chỉnh rộng 1,75 → 2,06 m; 525 → 549 điểm."
+1,L3,s02f06,7934,Car,M3,M4,2,E6,chinh,co,T,"Hộp ma ở 35,1 m (62 điểm, đáy chìm -0,81 m so với nền ước lượng), không có xe thật trên camera/LiDAR. Đã xóa trong K1."
+1,L3,s02f06,7941,Car,M3,M4,2,E6,chinh,co,T,"Hộp ma ở 39,3 m (17 điểm thưa, đáy chìm -0,95 m so với nền ước lượng). Đã xóa trong K1."
+1,L3,s02f06,,Bus,M3,M4,2,E5,chinh,co,PL,"Thiếu hộp Bus ở khoảng 44,5 m (353 điểm LiDAR rõ thân xe buýt). Đã thêm hộp r1-L3-K1-4237 (12,26x2,96x3,42 m)."
+1,L3,s02f06,,Car,M3,M4,2,E5,chinh,co,PL,"Thiếu hộp Car ở khoảng 44,6 m (80 điểm LiDAR rõ thân xe). Đã thêm hộp r1-L3-K1-4238 (3,78x1,95x2,02 m)."
+1,L3,s02f06,,Pedestrian,M3,M4,2,E5,nang,co,PL,"Thiếu hộp Pedestrian trong bán kính <=30 m (24,6 m, 47 điểm LiDAR). Đã thêm hộp r1-L3-K1-4239 (0,79x0,72x1,75 m)."
+1,L3,s02f24,7964,Car,M3,M4,2,E6,chinh,co,PL,"Hộp giữ từ pre-label ở 22,7 m có đáy chìm -0,34 m, không tương ứng vật thật. Đã xóa trong K1."
+1,L3,s02f24,7966,Car,M3,M4,2,E2,chinh,co,PL,"Đáy hộp ban đầu lơ lửng +0,50 m so với nền ước lượng (R_DAY). Đã hạ đáy về +0,09 m."
+1,L3,s02f24,7966,Car,M3,M4,2,E3,chinh,co,PL,"Kích thước ban đầu 3,63x1,62x1,53 m nhỏ hơn thân xe (>15% ở chiều rộng và cao). Đã nới về 3,82x1,99x1,86 m."
+1,L3,s02f24,7971,Car,M3,M4,2,E3,chinh,co,PL,"Chiều cao hộp ban đầu 1,49 m thấp hơn cụm điểm thân xe (>15%). Đã nâng cao lên 1,80 m và hạ đáy -0,27 m."
+1,L3,s05f39,8111,Bus,M3,M4,2,E3,chinh,co,T,"Hộp Bus ban đầu 6,58x4,59x2,96 m ngoài dải kích thước Bus (R_SIZE). Đã chỉnh về 12,78x2,99x2,96 m."
+1,L3,s05f39,8111,Bus,M3,M4,2,E7,chinh,co,T,"Tâm hộp Bus lệch 5,57 m so với cụm điểm thân xe trên Top. Đã dời tâm ôm đủ thân xe buýt."
+1,L4,s03f05,4083,Car,M4,M5,2,E3,chinh,co,T,"Hộp Car ban đầu 3,58x1,63 m ngắn và hẹp hơn thân xe (>15%). Đã vẽ lại thành r1-L4-K1-2698 (4,50x1,90x1,47 m)."
+1,L4,s03f05,4083,Car,M4,M5,2,E7,chinh,co,T,"Tâm hộp lệch 0,67 m so với cụm điểm thân xe trên Top. Đã dời về đúng tâm bằng hộp r1-L4-K1-2698."
+1,L4,s03f05,4087,Car,M4,M5,2,E7,chinh,co,PL,"Hộp giữ từ pre-label lệch tâm 0,30 m theo trục y và hơi ngắn. Đã dịch tâm và nới khung lên 4,50x1,90 m, hạ đáy 0,09 m."
+1,L4,s03f05,4172,Cyclist,M4,M5,2,E3,chinh,co,T,"Hộp Cyclist rộng 0,68 m cắt một phần cụm điểm người và xe. Đã nới chiều rộng lên 1,05 m."
+1,L4,s03f05,4172,Cyclist,M4,M5,2,E7,chinh,co,T,"Tâm hộp lệch 0,32 m so với cụm điểm trên Top. Đã dịch tâm và chỉnh hướng 6 độ."
+1,L4,s01f54,4048,Cyclist,M4,M1,3,E2,chinh,co,T,"Side cho thấy đáy khoảng -1,74 m, thấp hơn nền cạnh xe khoảng 0,40 m. Cam07 xác nhận xe ở phần đường cao. Đã đưa đáy về -1,34 m và giữ đỉnh hộp."
+1,L4,s01f54,4049,Car,M4,M1,3,E8,nhe,co,PL,Cam01 và cam03 cho thấy xe gần che phần lớn thân xe ở xa. Đã bật occluded.
+1,L4,s01f54,4051,Car,M4,M1,3,E8,nhe,co,PL,Cam01 và cam03 thấy xe bạc phía trước che phần dưới và bên trái xe đen. Đã bật occluded.
+1,L4,s03f05,r1-L4-K1-2698,Car,M4,M1,3,E8,nhe,co,K1,Hộp vẽ lại ở K1 bao xe ở giữa hai xe gần hơn. Cam01 và cam03 chỉ thấy một phần thân. Đã bật occluded.
+1,L4,s05f17,4176,Truck,M4,M1,3,E8,nhe,co,T,Cam06 cho thấy cột và dải cây che phần dưới xe ben. Cam05 cũng có cây che phần đầu. Đã bật occluded.
+1,L4,s05f17,4177,Truck,M4,M1,3,E8,nhe,co,T,Cam05 và cam09 đều thấy dải cây che thân dưới của van. Đã bật occluded.
+1,L5,s01f03,2606,Car,M5,M1,2,E4,chinh,co,T,Cam01 và cam06 thấy cabin và thùng hàng. Đã đổi Car sang Truck.
+1,L5,s01f03,2606,Car,M5,M1,2,E1,nang,co,T,Trên cam06 đầu cabin ở trái nhưng mũi hộp chỉ về thùng hàng bên phải. Đã xoay 180 độ.
+1,L5,s01f03,2606,Car,M5,M1,2,E8,nhe,co,T,Cam01 và cam06 thấy cột và xe con che phần dưới của xe tải. Đã bật occluded.
+1,L5,s03f52,2534,Car,M5,M1,2,E8,nhe,co,PL,Cam05 và cam06 chỉ thấy nóc xe. Dải cây che phần lớn thân. Đã bật occluded.
+1,L5,s03f52,,Cyclist,M5,M1,2,E5,nang,co,PL,"Cam01 và cam07 thấy người mặc áo trắng đang lái xe sau lan can. Cụm LiDAR ở khoảng 9,6 m. Đã thêm hộp r1-L5-K1-251."
+1,L5,s05f03,,Truck,M5,M1,2,E5,nang,co,PL,"Cam09 thấy trực diện cabin xe tải xanh. Cam05 và LiDAR xác nhận xe trong khoảng 9,3 m. Đã thêm hộp r1-L5-K1-252."
+1,L5,s05f50,2599,Car,M5,M1,2,E1,nang,co,PL,Trên cam09 đầu xe trắng ở trái và đuôi ở phải. Mũi hộp ban đầu chỉ về đuôi. Đã xoay 180 độ.
+1,L5,s05f50,2599,Car,M5,M1,2,E8,nhe,co,PL,Cam05 bị hàng cây che. Cam09 thấy cột che phần giữa thân xe. Đã bật occluded.
+1,L5,s04f18,,Cyclist,M5,M2,3,E5,nang,co,PL,"Cam09 thấy người đang lái xe hai bánh. Điểm LiDAR cùng silhouette ở khoảng 12,3 m, không có hộp tương ứng ở r0 hoặc K1. Đã thêm r1-L5-K2-cyclist-01 bao người và xe."

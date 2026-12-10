@@ -1,0 +1,121 @@
+{
+  "loi_tac_gia": [
+    {
+      "tac_gia": "M1",
+      "ma_loi": "E1",
+      "so_loi": 2
+    },
+    {
+      "tac_gia": "M1",
+      "ma_loi": "E2",
+      "so_loi": 18
+    },
+    {
+      "tac_gia": "M1",
+      "ma_loi": "E3",
+      "so_loi": 10
+    },
+    {
+      "tac_gia": "M1",
+      "ma_loi": "E4",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "M1",
+      "ma_loi": "E5",
+      "so_loi": 2
+    },
+    {
+      "tac_gia": "M1",
+      "ma_loi": "E6",
+      "so_loi": 14
+    },
+    {
+      "tac_gia": "M2",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "M3",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "M3",
+      "ma_loi": "E6",
+      "so_loi": 2
+    },
+    {
+      "tac_gia": "M3",
+      "ma_loi": "E7",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "M4",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "M4",
+      "ma_loi": "E3",
+      "so_loi": 2
+    },
+    {
+      "tac_gia": "M4",
+      "ma_loi": "E7",
+      "so_loi": 2
+    },
+    {
+      "tac_gia": "M4",
+      "ma_loi": "E8",
+      "so_loi": 2
+    },
+    {
+      "tac_gia": "M5",
+      "ma_loi": "E1",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "M5",
+      "ma_loi": "E4",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "M5",
+      "ma_loi": "E8",
+      "so_loi": 1
+    }
+  ],
+  "loi_con_ton_sau_k1": [
+    {
+      "k1": "M1",
+      "ma_loi": "E5",
+      "so_loi": 1
+    },
+    {
+      "k1": "M2",
+      "ma_loi": "E4",
+      "so_loi": 1
+    },
+    {
+      "k1": "M2",
+      "ma_loi": "E8",
+      "so_loi": 5
+    },
+    {
+      "k1": "M3",
+      "ma_loi": "E3",
+      "so_loi": 5
+    },
+    {
+      "k1": "M5",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "k1": "M5",
+      "ma_loi": "E8",
+      "so_loi": 4
+    }
+  ]
+}

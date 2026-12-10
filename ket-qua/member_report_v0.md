@@ -12,6 +12,18 @@
 
 Đo hai bản tác giả L1 trên cùng 6 frame, cùng Data-VF và cùng bộ luật dùng cho phép so sánh. Chỉ số phản ánh số cờ cần rà soát. Ghi riêng cờ đã xác minh và lý do giữ cờ còn mở.
 
+## M2 · Phan Lê Hoàng Phúc
+
+Ở lượt K1 của L1, tôi đối chiếu camera và LiDAR trên 6 frame, xóa 14 hộp ma, thêm 2 vật thiếu hộp (`s05f07/r1-L1-K1-9770`, `s05f43/r1-L1-K1-9772`), đổi lớp `s05f07/40` sang `Truck`, xoay 2 xe ngược đầu và chỉnh đáy, kích thước cho các hộp lơ lửng/chật. Tôi ghi 47 dòng lỗi kèm bằng chứng. [Audit L1 K1](audit/r1_L1_K1.csv)
+
+Ở lượt tác giả L2 vòng 2, tôi sẽ chạy `checks.py` trước khi lưu, rà toàn bộ các ca `R_CENTER` (18 cờ), `R_DAY` (5 cờ) và `R_SIZE` (1 cờ) trên Top, Side, Front và camera để giảm sai lệch tâm, đáy chạm nền và kích thước; các ca thiếu điểm nền hoặc bị che khuất một phần sẽ ghi rõ căn cứ giữ lại.
+
+| Chỉ số | Vòng 1 | Mục tiêu vòng 2 |
+| --- | ---: | ---: |
+| Số cờ script trên 10 cuboid ở lượt tác giả L2 | 3,81 (24 cờ / 63 hộp) | ≤ 2,50 |
+
+Đo hai bản tác giả L2 (`r1_L2_T.csv` và `r2_L2_T.csv`) trên cùng 6 frame, cùng Data-VF và cùng bộ luật `checks.py`. Kết quả vòng 2 sẽ ghi thêm số cờ đã xử lý và lý do giữ lại các cờ còn mở.
+
 ## M3 · Nguyễn Thế Phách
 
 Ở lượt K2 của L1, tôi đối chiếu ảnh camera với snapshot K1 và sửa 7 lỗi trên 6 hộp, gồm 2 lỗi phân lớp Car/Truck và 5 lỗi cờ che khuất. Bản xuất giữ 73 ID trên 6 frame. [Audit L1 K2](audit/r1_L1_K2.csv)

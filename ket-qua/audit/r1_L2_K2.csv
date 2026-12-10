@@ -1,0 +1,6 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L2,s04f05,9589,Car,M2,M4,3,E3,chinh,co,PL,"Đối chiếu lại snapshot K1/K2 với ảnh camera và LiDAR Data-VF: K2 chỉnh cao 1,76 → 2,20 m; 294 → 373 điểm."
+1,L2,s04f05,9594,Car,M2,M4,3,E3,chinh,co,PL,"Đối chiếu lại snapshot K1/K2 với ảnh camera và LiDAR Data-VF: K2 chỉnh cao 1,59 → 1,91 m; 4.733 → 6.587 điểm."
+1,L2,s04f33,9620,Car,M2,M4,3,E3,chinh,co,PL,"Đối chiếu lại snapshot K1/K2 với ảnh camera và LiDAR Data-VF: K2 chỉnh dài 4,48 → 5,44 m; 1.250 → 1.360 điểm."
+1,L2,s04f33,9682,Car,M2,M4,3,E3,chinh,co,T,"Đối chiếu lại snapshot K1/K2 với ảnh camera và LiDAR Data-VF: K2 chỉnh cao 1,55 → 2,20 m; 160 → 212 điểm."
+1,L2,s05f38,9641,Car,M2,M4,3,E3,chinh,co,PL,"Đối chiếu lại snapshot K1/K2 với ảnh camera và LiDAR Data-VF: K2 chỉnh rộng 1,75 → 2,06 m; 525 → 549 điểm."

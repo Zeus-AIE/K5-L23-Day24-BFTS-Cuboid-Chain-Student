@@ -1,0 +1,3 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L5,s04f18,,Cyclist,M5,M2,3,E5,nang,co,PL,"Cam09 thấy người đang lái xe hai bánh. Điểm LiDAR cùng silhouette ở khoảng 12,3 m, không có hộp tương ứng ở r0 hoặc K1. Đã thêm r1-L5-K2-cyclist-01 bao người và xe."
+1,L5,s03f52,2534,Car,M5,M2,3,E2,chinh,khong,PL,"Chờ phân xử R-BFTS-04, chưa xác nhận E2. Đáy -1,78 m; nền ước lượng -1,06 m. Cam05/06 bị dải cây che và lát cắt LiDAR không thấy mặt đường ngay dưới xe; giữ hộp."

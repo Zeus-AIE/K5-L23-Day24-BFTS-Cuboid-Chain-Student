@@ -1,0 +1,48 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s02f15,83,Cyclist,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) không có vật thật tương ứng ở 30.7m; đã xóa
+1,L1,s02f15,86,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 26.2m; đã xóa
+1,L1,s02f15,87,Pedestrian,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 36.7m; đã xóa
+1,L1,s02f15,88,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 29.7m; đã xóa
+1,L1,s02f15,74,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.29m trên nền); đã hạ chạm nền
+1,L1,s02f15,74,Car,M1,M2,2,E3,chinh,co,T,Hộp chật cắt thân xe (lệch 21.8%); đã nới ôm cụm điểm
+1,L1,s02f15,77,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.27m trên nền); đã hạ chạm nền
+1,L1,s02f15,77,Car,M1,M2,2,E3,chinh,co,T,Hộp chật cắt thân xe (lệch 28.3%); đã nới ôm cụm điểm
+1,L1,s02f15,78,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.25m trên nền); đã hạ chạm nền
+1,L1,s02f15,78,Car,M1,M2,2,E3,chinh,co,T,Hộp chật cắt thân xe (lệch 19.3%); đã nới ôm cụm điểm
+1,L1,s02f15,81,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.39m trên nền); đã hạ chạm nền
+1,L1,s02f15,81,Car,M1,M2,2,E3,chinh,co,T,Hộp chật cắt thân xe (lệch 30.8%); đã nới ôm cụm điểm
+1,L1,s03f07,67,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 17.0m; đã xóa
+1,L1,s03f07,68,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 8.7m; đã xóa
+1,L1,s03f07,61,Car,M1,M2,2,E1,nang,co,T,Top + camera: mũi tên quay ngược 180 độ về đuôi xe; đã xoay lại đầu xe
+1,L1,s03f07,63,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lún dưới mặt đường (~0.18m); đã nâng chạm nền
+1,L1,s03f07,65,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lún dưới mặt đường (~0.20m); đã nâng chạm nền
+1,L1,s03f07,66,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lún nhẹ dưới mặt đường (~0.09m); đã nâng chạm nền
+1,L1,s03f07,69,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.22m trên nền); đã hạ chạm nền
+1,L1,s03f07,70,Cyclist,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.33m trên nền); đã hạ chạm nền
+1,L1,s03f34,18,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 29.2m; đã xóa
+1,L1,s03f34,20,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 27.2m; đã xóa
+1,L1,s03f34,21,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 34.3m; đã xóa
+1,L1,s03f34,22,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 24.8m; đã xóa
+1,L1,s05f00,50,Cyclist,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 22.7m; đã xóa
+1,L1,s05f00,52,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 30.9m; đã xóa
+1,L1,s05f00,54,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa (hộp ma) ở 10.9m; đã xóa
+1,L1,s05f00,43,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.21m trên nền); đã hạ chạm nền
+1,L1,s05f00,43,Car,M1,M2,2,E3,chinh,co,T,Hộp chật cắt thân xe (lệch 19.6%); đã nới ôm cụm điểm
+1,L1,s05f00,47,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.40m trên nền); đã hạ chạm nền
+1,L1,s05f00,47,Car,M1,M2,2,E3,chinh,co,T,Hộp chật (lệch 25.2%); đã nới ôm cụm điểm
+1,L1,s05f00,55,Truck,M1,M2,2,E3,chinh,co,T,Hộp Truck chật cắt thân xe tải (lệch 80.3%); đã nới khớp thùng xe
+1,L1,s05f07,39,Car,M1,M2,2,E6,chinh,co,T,Hộp thừa ở rìa 50.0m; đã xóa
+1,L1,s05f07,40,Truck,M1,M2,2,E4,chinh,co,T,Camera: xe tải nhưng gán nhầm Car; đã đổi sang Truck
+1,L1,s05f07,40,Truck,M1,M2,2,E1,nang,co,T,Top + camera: hướng đầu xe ngược 180 độ; đã xoay lại
+1,L1,s05f07,40,Truck,M1,M2,2,E3,chinh,co,T,Kích thước xe tải thiếu nhiều (lệch 101.8%); đã nới khớp thân xe
+1,L1,s05f07,26,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.45m trên nền); đã hạ chạm nền
+1,L1,s05f07,26,Car,M1,M2,2,E3,chinh,co,T,Hộp chật (lệch 26.6%); đã nới ôm cụm điểm
+1,L1,s05f07,32,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.31m trên nền); đã hạ chạm nền
+1,L1,s05f07,33,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.29m trên nền); đã hạ chạm nền
+1,L1,s05f07,36,Car,M1,M2,2,E3,chinh,co,T,Hộp chật (lệch 39.3%); đã nới ôm cụm điểm
+1,L1,s05f07,,Cyclist,M1,M2,2,E5,nang,co,T,Sót Cyclist ở (-10.9; 3.2) cách 11.4m (<=30m); đã thêm hộp mới (ID xuất: r1-L1-K1-9770)
+1,L1,s05f43,5,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.39m trên nền); đã hạ chạm nền
+1,L1,s05f43,6,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.27m trên nền); đã hạ chạm nền
+1,L1,s05f43,10,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.38m trên nền); đã hạ chạm nền
+1,L1,s05f43,14,Car,M1,M2,2,E2,chinh,co,T,Side/Front: đáy lơ lửng (~0.28m trên nền); đã hạ chạm nền
+1,L1,s05f43,,Car,M1,M2,2,E5,nang,co,T,Sót Car ở (3.8; 10.6) cách 11.3m (<=30m); đã thêm hộp mới (ID xuất: r1-L1-K1-9772)
