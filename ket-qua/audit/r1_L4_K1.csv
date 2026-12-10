@@ -1,0 +1,6 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L4,s03f05,4083,Car,M4,M5,2,E3,chinh,co,T,"Hộp Car ban đầu 3,58x1,63 m ngắn và hẹp hơn thân xe (>15%). Đã vẽ lại thành r1-L4-K1-2698 (4,50x1,90x1,47 m)."
+1,L4,s03f05,4083,Car,M4,M5,2,E7,chinh,co,T,"Tâm hộp lệch 0,67 m so với cụm điểm thân xe trên Top. Đã dời về đúng tâm bằng hộp r1-L4-K1-2698."
+1,L4,s03f05,4087,Car,M4,M5,2,E7,chinh,co,PL,"Hộp giữ từ pre-label lệch tâm 0,30 m theo trục y và hơi ngắn. Đã dịch tâm và nới khung lên 4,50x1,90 m, hạ đáy 0,09 m."
+1,L4,s03f05,4172,Cyclist,M4,M5,2,E3,chinh,co,T,"Hộp Cyclist rộng 0,68 m cắt một phần cụm điểm người và xe. Đã nới chiều rộng lên 1,05 m."
+1,L4,s03f05,4172,Cyclist,M4,M5,2,E7,chinh,co,T,"Tâm hộp lệch 0,32 m so với cụm điểm trên Top. Đã dịch tâm và chỉnh hướng 6 độ."
