@@ -1,0 +1,8 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s02f15,71,Car,M1,M3,3,E8,nhe,co,PL,Cam05 và cam09 thấy lan can che phần dưới xe trắng. Bật occluded.
+1,L1,s02f15,74,Car,M1,M3,3,E8,nhe,co,PL,Cam05 và cam09 thấy lan can che bánh và thân dưới sedan đen. Bật occluded.
+1,L1,s02f15,75,Car,M1,M3,3,E8,nhe,co,PL,Cam01 và cam03 thấy lan can che bánh và cản dưới xe Volvo. Bật occluded.
+1,L1,s02f15,77,Car,M1,M3,3,E8,nhe,co,PL,Cam01 và cam03 thấy sedan phía trước và lan can che một phần xe Porsche. Bật occluded.
+1,L1,s03f07,64,Car,M1,M3,3,E4,chinh,co,PL,Cam01 và cam03 cho thấy van chở hàng với biển quảng cáo dịch vụ vận chuyển trên cửa khoang hàng. Đổi Car sang Truck.
+1,L1,s03f07,64,Car,M1,M3,3,E8,nhe,co,PL,"Cam01, cam03 và cam06 thấy xe đen phía trước che góc sau bên trái của van. Bật occluded."
+1,L1,s05f43,r1-L1-K1-9772,Car,M1,M3,3,E4,chinh,co,K1,"Cam05 và cam09 thấy van trắng có khoang hàng kín với hông liền, không có dãy cửa kính hành khách. Đổi Car sang Truck."
