@@ -8,4 +8,4 @@ M3 nhận `r2_L2_K1.csv` từ M4 ở commit `5f5cef1`. Sau khi rà ảnh chiếu
 | E7 · `R_CENTER` | `s05f38/9684` | Cam01/cam03 cho thấy biên đuôi van xanh nằm trong khung sau khi K1 thu rộng về 2,10 m. Ảnh chỉ cho thấy đuôi và một phần hông. Giữ tâm, kích thước và lớp hiện tại. |
 | E7 · `R_CENTER` | `s01f55/9483,9487`; `s03f38/9550`; `s04f05/9590,9593,9597`; `s04f33/9619,9621`; `s05f38/9641,9643` | Giữ tâm vì ảnh chiếu trên các góc nhìn hữu ích vẫn bao thân xe. Một số góc chủ yếu thấy đầu hoặc đuôi, hoặc bị xe gần che, nên trung điểm cụm LiDAR chưa đủ căn cứ để dịch toàn bộ hộp. |
 
-Chuyển ca `s03f25/9516` cho nhóm phân xử trước khi chốt quyết định QC5.
+**Bàn giao phân xử:** M1 (Lã Thái Hòa), người phụ trách nghiệm thu QC5, nhận ca `L2/s03f25/9516` để xác minh mặt đường ở Side/Front hoặc ghi rõ chưa đủ bằng chứng. Đến khi có kết luận, giữ nguyên đáy và ghi ca là chờ phân xử trong QC5; không tính đây là lỗi E2 đã xác minh.

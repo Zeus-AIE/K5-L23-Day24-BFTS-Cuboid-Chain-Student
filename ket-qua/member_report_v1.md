@@ -16,6 +16,8 @@ Hai vòng dùng cùng 6 frame L2, cùng Data-VF và cùng bộ luật `checks.py
 
 Ở lượt tác giả L3, tôi đối chiếu ảnh camera cùng frame và BEV, xác nhận và sửa 10 cờ che khuất. Hai vòng dùng cùng 6 frame, cùng cách tính và cùng bộ kiểm tra. [QC L3 vòng 2](audit/r2_L3_T_qc.md)
 
+Ở lượt K2 của L2 vòng 2, tôi nhận bản K1 từ M4, rà ảnh chiếu camera và BEV, giữ 60 cuboid trên 6 frame và không xác nhận lỗi mới. Bản K2 còn 12 cờ (2,00 cờ/10 hộp). Ca `s03f25/9516` vẫn chờ phân xử vì cây che phần dưới và không có điểm LiDAR đủ gần đáy để xác định mặt đường; tôi giữ nguyên hình học và bàn giao M1 (Lã Thái Hòa, phụ trách nghiệm thu QC5) quyết định. [QC L2 K2 vòng 2](audit/r2_L2_K2_qc.md)
+
 | Chỉ số | Vòng 1 | Mục tiêu | Vòng 2 |
 | --- | ---: | ---: | ---: |
 | Cờ script trên 10 cuboid ở lượt tác giả L3 | 4,72 (25/53) | ≤ 3,00 | 3,02 (16/53) |
