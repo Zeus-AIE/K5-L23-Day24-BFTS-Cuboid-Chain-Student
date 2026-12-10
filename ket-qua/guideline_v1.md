@@ -1,4 +1,4 @@
-# Guideline v1 · BFTS · Day 24 (Bản thảo chờ duyệt CR)
+# Guideline v1 · BFTS · Day 24
 
 Áp dụng cho tác giả, K1 và K2 ở **Vòng 2**. Dùng cuboid **Shape** theo từng frame, kiểm trong bán kính ngang **50 m** tính theo tâm hộp. Dùng đúng năm lớp **Car, Truck, Bus, Pedestrian, Cyclist**. Đối chiếu Perspective, Top, Side, Front và tối thiểu **2 camera** cùng frame khi có trong khung hình.
 
@@ -19,7 +19,7 @@
 
 ## Changelog (v0 → v1)
 
-| Mã CR chờ duyệt | Rule ID | Thay đổi từ v0 sang v1 | Căn cứ số liệu Vòng 1 |
+| Mã CR đã duyệt | Rule ID | Thay đổi từ v0 sang v1 | Căn cứ số liệu Vòng 1 |
 | --- | --- | --- | --- |
 | `CR-01` | `[R-BFTS-01]` | Bổ sung kiểm tra vật che hạ tầng (lan can, xe trước) và đối chiếu 2 camera | Vòng 1 có 13 lỗi `E8 nhẹ` (5 ca sót trên `L1/s02f15`, `s03f07`) |
 | `CR-02` | `[R-BFTS-03]` | Bắt buộc kiểm cực đầu/đuôi trên camera cho cờ `R_AXIS` và xe `l ≥ 1,4×w` | Vòng 1 có 4 ca `E1 nặng` ngược đầu 180° (`L1`, `L5`) |
@@ -28,9 +28,9 @@
 | `CR-05` | `[R-BFTS-06]` | Tách tiêu chí tâm & kích thước thành Rule ID riêng, nối với `R_CENTER`/`R_SIZE` | Vòng 1 có 4 `E7 chính` (lệch tới 5,57 m) và 20 `E3 chính`; `R_CENTER` nhiều nhất ở `checks.py` |
 | `CR-06` | `[R-BFTS-02]` | Thêm bước quét camera+LiDAR ≤30 m ở lượt T và rà `R_PTS`/`R_DUPLICATE` | Vòng 1 có 19 `E6 chính` (hộp ma) và 8 `E5` (6 `E5 nặng` ≤30 m) |
 
-## Rà soát của M1 trước khi chốt v1
+## Quyết định nội bộ của BFTS
 
-M1 thống nhất đề xuất áp dụng cả 6 CR với các điểm làm rõ dưới đây. Bảng CR giữ trạng thái chờ duyệt để Coach/LC xác nhận theo [đề lab](../docs/lab-day24.html). M2 dùng kết quả duyệt chính thức để chốt bản v1.
+Sau khi các thành viên BFTS thảo luận, M1 duyệt cả 6 đề xuất CR-01 đến CR-06 để nhóm áp dụng ở vòng 2. Các điểm làm rõ dưới đây áp dụng khi đọc bảng quy tắc. Đây là quyết định nội bộ của BFTS.
 
 - **CR-01 và CR-02:** Đối chiếu hai camera khi có góc nhìn hữu ích. Dùng dấu hiệu đầu/đuôi trên ảnh để xác nhận yaw. Nếu ảnh bị che hoặc chưa phân biệt được, ghi ca cần phân xử.
 - **CR-03:** Dùng 0,20 m làm mục tiêu khi xác định được nền tại vị trí xe. Ngưỡng ghi E2 vẫn là sai lệch trên 0,30 m.
