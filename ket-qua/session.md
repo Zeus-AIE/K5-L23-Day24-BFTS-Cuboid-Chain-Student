@@ -13,3 +13,7 @@
 | L3        | M3      | `53` trên CVAT local (cổng 8080)        |
 | L4        | M4      | Chưa ghi                                |
 | L5        | M5      | `30` trên CVAT local của M5 (cổng 8080) |
+
+## Bàn giao L3 vòng 1
+
+M3 bàn giao [snapshot tác giả L3](snapshots/r1_L3_T.csv) từ commit `1de9b5b`. Bản này có 53 cuboid trên đúng 6 frame theo lịch. M4 nhận lượt K1 từ snapshot này, giữ `pp_id` theo bản nhập rồi xuất `r1_L3_K1.csv` cho M5 nhận lượt K2.
