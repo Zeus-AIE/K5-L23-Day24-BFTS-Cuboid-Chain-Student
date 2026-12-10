@@ -1,0 +1,23 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s02f15,78,Car,M1,M3,2,E8,nhe,co,PL,Cam06 thấy lan can che bánh và thân dưới sedan đen; cam01 thấy cùng dãy lan can bên làn đối diện. Bật occluded.,khong
+2,L1,s03f07,61,Car,M1,M3,2,E8,nhe,co,PL,Cam05 và cam09 thấy sedan bạc phía trước che một phần đầu xe màu tối. Bật occluded.,khong
+2,L1,s03f07,65,Car,M1,M3,2,E8,nhe,co,PL,Cam01 và cam03 thấy xe tải nhỏ và sedan gần camera che phần thân xe đỏ. Bật occluded.,khong
+2,L1,s05f07,26,Car,M1,M3,2,E8,nhe,co,K1,"Cam05 và cam09 thấy dải cây che phần dưới SUV màu tối. Bật lại occluded, cờ đã có ở r1_L1_T và bị tắt ở r1_L1_K1.",khong
+2,L2,s01f55,9508,Cyclist,M2,M4,2,E6,chinh,co,PL,"Cam01 và cam07 cho thấy hộp bao thân cây trên dải cây xanh, không có người hay xe đạp. Đã xóa hộp ma.",co
+2,L2,s01f55,9677,Cyclist,M2,M4,2,E2,chinh,co,T,"Lát cắt LiDAR cho thấy nền làn xe đạp ở khoảng -1,35 m trong khi đáy hộp chìm -1,81 m (lệch -0,46 m). Đã nâng đáy lên -1,35 m và giữ h = 1,40 m.",co
+2,L2,s01f55,9677,Cyclist,M2,M4,2,E8,nhe,co,T,Cam03 thấy dải cây xanh che nửa dưới người và xe đạp. Đã bật occluded.,khong
+2,L2,s01f55,9486,Car,M2,M4,2,E8,nhe,co,PL,Cam03 và cam01 thấy sedan trắng phía trước che góc sau bên trái của xe đen. Đã bật occluded.,khong
+2,L2,s03f25,9516,Car,M2,M4,2,E8,nhe,co,PL,"Cam05 và cam09 thấy dải cây phân cách che toàn bộ thân dưới và bánh xe. Đã bật occluded và giữ đáy do nền ước lượng -1,21 m dính tán cây.",khong
+2,L2,s03f25,9534,Car,M2,M4,2,E8,nhe,co,PL,Cam05 và cam09 thấy dải cây phân cách che thân dưới và bánh xe trắng làn đối diện. Đã bật occluded.,khong
+2,L2,s04f05,9589,Car,M2,M4,2,E8,nhe,co,PL,Cam01 và cam06 thấy lan can sắt bên đường che bánh và thân dưới xe bạc. Đã bật occluded.,khong
+2,L2,s04f05,9595,Car,M2,M4,2,E8,nhe,co,PL,Cam09 và cam05 thấy lan can sắt dải phân cách che nửa dưới xe làn đối diện. Đã bật occluded.,khong
+2,L2,s04f33,9622,Car,M2,M4,2,E8,nhe,co,PL,Cam05 và cam09 thấy lan can sắt dải phân cách che bánh và thân dưới xe làn đối diện. Đã bật occluded.,khong
+2,L2,s05f38,9684,Car,M2,M4,2,E3,chinh,co,T,"Cam03 và mặt cắt Front LiDAR cho thấy mặt sau van xanh rộng khoảng 2,05 m nhưng hộp rộng 2,51 m thừa sang làn bên phải. Đã thu chiều rộng về 2,10 m ôm sát thân xe.",co
+2,L2,s01f55,9513,Cyclist,M2,M2,1,E2,chinh,co,T,"Lát cắt LiDAR cho thấy dải nền sát vật khoảng -1,44 m. Nâng đáy từ -1,74 m đến -1,44 m, giữ mặt trên và giữ đủ 148 điểm trong hộp. Ca sát ngưỡng E2.",co
+2,L3,s05f39,8030,Car,M3,M4,3,E1,nang,co,PL,"Cam03 và cam01 cho thấy cửa hậu, biển số và đèn hậu van xanh hướng về camera nhưng mũi hộp ban đầu (yaw 94,8 độ) chỉ ngược về đuôi xe. Đã xoay 180 độ về 274,8 độ.",khong
+2,L3,s02f24,7963,Car,M3,M4,3,E2,chinh,co,PL,"Lát cắt Side và Front cho thấy mặt đường phẳng rõ ở -1,91 m trong khi đáy hộp lơ lửng tại -1,59 m (lệch +0,32 m). Đã hạ cả hộp xuống đáy -1,86 m (dz +0,05 m, giữ h = 1,66 m).",co
+2,L3,s01f29,7904,Car,M3,M4,3,E8,nhe,co,PL,Cam08 và cam09 cho thấy sedan trắng 7893 và dải cây che khuất phần lớn vị trí hộp. Đã bật occluded và giữ đáy chờ phân xử.,khong
+2,L5,s04f16,2549,Car,M5,M2,2,E8,nhe,co,T,Cam05 và cam06 thấy lan can che bánh và thân dưới SUV đen.,khong
+2,L5,s04f18,2562,Car,M5,M2,2,E8,nhe,co,T,Cam05 và cam06 thấy lan can che bánh và thân dưới xe đen.,khong
+2,L5,s04f18,2571,Car,M5,M2,2,E8,nhe,co,T,Cam05 và cam06 thấy lan can che phần dưới sedan sáng màu.,khong
+2,L5,s05f03,2586,Car,M5,M1,3,E1,nang,co,PL,Cam05 và cam09 thấy đèn pha và lưới tản nhiệt hướng về camera. Trên Top mũi hộp chỉ về phía xa camera. Đã xoay 180 độ.,khong
