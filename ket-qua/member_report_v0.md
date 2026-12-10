@@ -24,6 +24,18 @@
 
 Tính số cờ chia số cuboid được script kiểm rồi nhân 10. Dùng cùng sáu frame L3, cùng bộ luật `checks.py` ở commit `bcae5d6` và cùng dữ liệu Data-VF để so sánh `r1_L3_T.csv` với `r2_L3_T.csv`. Số cờ đo khối lượng cần rà soát. Kết quả vòng 2 sẽ ghi thêm số cờ đã xử lý và lý do giữ lại cờ còn mở.
 
+## M4 · Trịnh Đức Mạnh
+
+Ở lượt K1 của L3, tôi kiểm 53 cuboid trên 6 frame đối chiếu LiDAR và camera: xóa 3 hộp ma (`7934`, `7941`, `7964`), thêm 3 vật thiếu hộp trên `s02f06` (`r1-L3-K1-4237`, `r1-L3-K1-4238`, `r1-L3-K1-4239`) và sửa kích thước, đáy, tâm cho 3 hộp (`7966`, `7971`, `8111`). Tôi ghi 11 lỗi kèm số đo thực tế. [Audit L3 K1](audit/r1_L3_K1.csv)
+
+Ở lượt tác giả L4 vòng 2, tôi sẽ chạy `checks.py` trước khi lưu, kiểm toàn bộ ca `R_DAY`, `R_SIZE`, `R_AXIS`, `R_CENTER` trên Side/Front/Top để giảm lỗi kích thước, lệch tâm và đáy (các lỗi K1/K2 đã bắt trên `s03f05` và `s01f54`), đồng thời đối chiếu camera để kiểm đủ cờ `occluded`.
+
+| Chỉ số | Vòng 1 | Mục tiêu vòng 2 |
+| --- | ---: | ---: |
+| Số cờ script trên 10 cuboid ở lượt tác giả L4 | 4,71 (41 cờ / 87 hộp) | ≤ 3,00 |
+
+Đo hai bản tác giả L4 (`r1_L4_T.csv` và `r2_L4_T.csv`) trên cùng 6 frame, cùng Data-VF và cùng bộ luật `checks.py`. Kết quả vòng 2 sẽ ghi thêm số cờ đã xử lý và lý do giữ lại các cờ còn mở do góc quét LiDAR một mặt.
+
 ## M5 · Nguyễn Huy Vượng
 
 Ở lượt K1 của L4, tôi rà 87 cuboid trên 6 frame đối chiếu LiDAR và camera, sửa 3 hộp trên `s03f05` (vẽ lại hộp `4083` thành `r1-L4-K1-2698`, chỉnh tâm và kích thước cho `4087`, `4172`). Tôi ghi 5 lỗi kèm số đo thực tế. [Audit L4 K1](audit/r1_L4_K1.csv)

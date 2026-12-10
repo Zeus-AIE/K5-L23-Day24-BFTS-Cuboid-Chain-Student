@@ -16,7 +16,7 @@
 
 ## Bàn giao L3 vòng 1
 
-M3 bàn giao [snapshot tác giả L3](snapshots/r1_L3_T.csv) từ commit `1de9b5b`. Bản này có 53 cuboid trên đúng 6 frame theo lịch. M4 nhận lượt K1 từ snapshot này, giữ `pp_id` theo bản nhập rồi xuất `r1_L3_K1.csv` cho M5 nhận lượt K2.
+M3 bàn giao [snapshot tác giả L3](snapshots/r1_L3_T.csv) từ commit `1de9b5b`. Bản này có 53 cuboid trên đúng 6 frame theo lịch. M4 nhận lượt K1 từ snapshot này (Task `32` trên CVAT local của M4), xuất [snapshot K1 L3](snapshots/r1_L3_K1.csv) (53 cuboid) và [nhật ký L3 K1](audit/r1_L3_K1.csv) (11 lỗi) để M5 nhận lượt K2.
 
 ## Bàn giao L4 vòng 1
 

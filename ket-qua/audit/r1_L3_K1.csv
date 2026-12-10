@@ -1,0 +1,12 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L3,s02f06,7934,Car,M3,M4,2,E6,chinh,co,T,"Hộp ma ở 35,1 m (62 điểm, đáy chìm -0,81 m so với nền ước lượng), không có xe thật trên camera/LiDAR. Đã xóa trong K1."
+1,L3,s02f06,7941,Car,M3,M4,2,E6,chinh,co,T,"Hộp ma ở 39,3 m (17 điểm thưa, đáy chìm -0,95 m so với nền ước lượng). Đã xóa trong K1."
+1,L3,s02f06,,Bus,M3,M4,2,E5,chinh,co,PL,"Thiếu hộp Bus ở khoảng 44,5 m (353 điểm LiDAR rõ thân xe buýt). Đã thêm hộp r1-L3-K1-4237 (12,26x2,96x3,42 m)."
+1,L3,s02f06,,Car,M3,M4,2,E5,chinh,co,PL,"Thiếu hộp Car ở khoảng 44,6 m (80 điểm LiDAR rõ thân xe). Đã thêm hộp r1-L3-K1-4238 (3,78x1,95x2,02 m)."
+1,L3,s02f06,,Pedestrian,M3,M4,2,E5,nang,co,PL,"Thiếu hộp Pedestrian trong bán kính <=30 m (24,6 m, 47 điểm LiDAR). Đã thêm hộp r1-L3-K1-4239 (0,79x0,72x1,75 m)."
+1,L3,s02f24,7964,Car,M3,M4,2,E6,chinh,co,PL,"Hộp giữ từ pre-label ở 22,7 m có đáy chìm -0,34 m, không tương ứng vật thật. Đã xóa trong K1."
+1,L3,s02f24,7966,Car,M3,M4,2,E2,chinh,co,PL,"Đáy hộp ban đầu lơ lửng +0,50 m so với nền ước lượng (R_DAY). Đã hạ đáy về +0,09 m."
+1,L3,s02f24,7966,Car,M3,M4,2,E3,chinh,co,PL,"Kích thước ban đầu 3,63x1,62x1,53 m nhỏ hơn thân xe (>15% ở chiều rộng và cao). Đã nới về 3,82x1,99x1,86 m."
+1,L3,s02f24,7971,Car,M3,M4,2,E3,chinh,co,PL,"Chiều cao hộp ban đầu 1,49 m thấp hơn cụm điểm thân xe (>15%). Đã nâng cao lên 1,80 m và hạ đáy -0,27 m."
+1,L3,s05f39,8111,Bus,M3,M4,2,E3,chinh,co,T,"Hộp Bus ban đầu 6,58x4,59x2,96 m ngoài dải kích thước Bus (R_SIZE). Đã chỉnh về 12,78x2,99x2,96 m."
+1,L3,s05f39,8111,Bus,M3,M4,2,E7,chinh,co,T,"Tâm hộp Bus lệch 5,57 m so với cụm điểm thân xe trên Top. Đã dời tâm ôm đủ thân xe buýt."
