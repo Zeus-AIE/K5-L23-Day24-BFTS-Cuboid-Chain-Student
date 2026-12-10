@@ -1,0 +1,66 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+QC01,L1,s05f43,r1-L1-K1-9772,Truck,11.31,,,,,,Mau boc theo seed. Chua danh gia.
+QC02,L1,s05f43,11,Car,40.43,,,,,,Mau boc theo seed. Chua danh gia.
+QC03,L1,s05f43,15,Cyclist,24.97,,,,,,Mau boc theo seed. Chua danh gia.
+QC04,L1,s05f43,14,Car,35.26,,,,,,Mau boc theo seed. Chua danh gia.
+QC05,L1,s05f00,45,Car,5.28,,,,,,Mau boc theo seed. Chua danh gia.
+QC06,L1,s03f07,63,Car,24.64,,,,,,Mau boc theo seed. Chua danh gia.
+QC07,L1,s05f07,40,Truck,16.99,,,,,,Mau boc theo seed. Chua danh gia.
+QC08,L1,s05f07,25,Car,12.29,,,,,,Mau boc theo seed. Chua danh gia.
+QC09,L1,s05f00,55,Truck,10.16,,,,,,Mau boc theo seed. Chua danh gia.
+QC10,L1,s03f07,58,Car,7.73,,,,,,Mau boc theo seed. Chua danh gia.
+QC11,L1,s05f07,37,Cyclist,26.05,,,,,,Mau boc theo seed. Chua danh gia.
+QC12,L1,s03f07,70,Cyclist,9.16,,,,,,Mau boc theo seed. Chua danh gia.
+QC13,L2,s04f33,9625,Car,31.46,,,,,,Mau boc theo seed. Chua danh gia.
+QC14,L2,s04f33,9621,Car,26.42,,,,,,Mau boc theo seed. Chua danh gia.
+QC15,L2,s01f55,9492,Car,22.34,,,,,,Mau boc theo seed. Chua danh gia.
+QC16,L2,s04f05,9608,Car,23.05,,,,,,Mau boc theo seed. Chua danh gia.
+QC17,L2,s04f33,9618,Car,26.89,,,,,,Mau boc theo seed. Chua danh gia.
+QC18,L2,s05f38,9684,Car,29.44,,,,,,Mau boc theo seed. Chua danh gia.
+QC19,L2,s04f33,9620,Car,10.69,,,,,,Mau boc theo seed. Chua danh gia.
+QC20,L2,s01f55,9504,Car,19.78,,,,,,Mau boc theo seed. Chua danh gia.
+QC21,L2,s04f05,9589,Car,23.91,,,,,,Mau boc theo seed. Chua danh gia.
+QC22,L2,s04f05,9595,Car,33.45,,,,,,Mau boc theo seed. Chua danh gia.
+QC23,L2,s04f33,9626,Car,47.25,,,,,,Mau boc theo seed. Chua danh gia.
+QC24,L2,s04f05,9597,Car,24.03,,,,,,Mau boc theo seed. Chua danh gia.
+QC25,L3,s01f29,7895,Car,48.09,,,,,,Mau boc theo seed. Chua danh gia.
+QC26,L3,s02f24,7963,Car,28.52,,,,,,Mau boc theo seed. Chua danh gia.
+QC27,L3,s02f24,7970,Pedestrian,8.20,,,,,,Mau boc theo seed. Chua danh gia.
+QC28,L3,s04f50,7998,Car,30.51,,,,,,Mau boc theo seed. Chua danh gia.
+QC29,L3,s01f29,7894,Car,40.95,,,,,,Mau boc theo seed. Chua danh gia.
+QC30,L3,s02f06,7931,Car,21.40,,,,,,Mau boc theo seed. Chua danh gia.
+QC31,L3,s02f24,7960,Car,14.41,,,,,,Mau boc theo seed. Chua danh gia.
+QC32,L3,s01f29,7904,Car,26.08,,,,R-BFTS-04,yes,"Mau boc theo seed. Nghi E2, chua xac nhan nen ngay duoi xe."
+QC33,L3,s02f06,7950,Cyclist,31.23,,,,,,Mau boc theo seed. Chua danh gia.
+QC34,L3,s02f06,r1-L3-K1-4238,Car,44.63,,,,,,Mau boc theo seed. Chua danh gia.
+QC35,L3,s02f24,7961,Car,15.74,,,,,,Mau boc theo seed. Chua danh gia.
+QC36,L3,s01f29,7889,Car,12.11,,,,,,Mau boc theo seed. Chua danh gia.
+QC37,L4,s05f44,4155,Car,34.52,,,,,,Mau boc theo seed. Chua danh gia.
+QC38,L4,s05f44,4151,Car,26.58,,,,,,Mau boc theo seed. Chua danh gia.
+QC39,L4,s04f59,4112,Car,40.44,,,,,,Mau boc theo seed. Chua danh gia.
+QC40,L4,s04f59,4097,Car,23.26,,,,,,Mau boc theo seed. Chua danh gia.
+QC41,L4,s05f17,4115,Car,6.19,,,,,,Mau boc theo seed. Chua danh gia.
+QC42,L4,s03f05,4091,Car,17.10,,,,,,Mau boc theo seed. Chua danh gia.
+QC43,L4,s05f17,4113,Car,12.89,,,,,,Mau boc theo seed. Chua danh gia.
+QC44,L4,s05f44,4152,Car,44.61,,,,,,Mau boc theo seed. Chua danh gia.
+QC45,L4,s04f59,4175,Cyclist,14.07,,,,,,Mau boc theo seed. Chua danh gia.
+QC46,L4,s01f54,4036,Car,9.23,,,,,,Mau boc theo seed. Chua danh gia.
+QC47,L4,s04f59,4100,Car,43.09,,,,,,Mau boc theo seed. Chua danh gia.
+QC48,L4,s04f59,4107,Car,34.77,,,,,,Mau boc theo seed. Chua danh gia.
+QC49,L5,s05f03,2589,Car,36.55,,,,,,Mau boc theo seed. Chua danh gia.
+QC50,L5,s04f16,2546,Car,25.76,,,,,,Mau boc theo seed. Chua danh gia.
+QC51,L5,s04f16,2543,Car,21.04,,,,,,Mau boc theo seed. Chua danh gia.
+QC52,L5,s01f03,2529,Car,27.53,,,,,,Mau boc theo seed. Chua danh gia.
+QC53,L5,s04f18,2578,Car,37.59,,,,,,Mau boc theo seed. Chua danh gia.
+QC54,L5,s04f16,2552,Car,35.12,,,,,,Mau boc theo seed. Chua danh gia.
+QC55,L5,s04f18,2562,Car,14.58,,,,,,Mau boc theo seed. Chua danh gia.
+QC56,L5,s01f03,2528,Car,48.87,,,,,,Mau boc theo seed. Chua danh gia.
+QC57,L5,s04f16,2551,Car,5.92,,,,,,Mau boc theo seed. Chua danh gia.
+QC58,L5,s03f52,2533,Car,31.51,,,,,,Mau boc theo seed. Chua danh gia.
+QC59,L5,s04f18,2574,Car,46.90,,,,,,Mau boc theo seed. Chua danh gia.
+QC60,L5,s01f03,2515,Car,15.25,,,,,,Mau boc theo seed. Chua danh gia.
+QC61,L1,s05f07,32,Car,36.32,,,,R-BFTS-04,yes,"Kiem bo sung theo audit. Nghi E2, chua xac nhan nen ngay duoi xe."
+QC62,L2,s03f25,9516,Car,31.67,,,,R-BFTS-04,yes,"Kiem bo sung theo audit. Nghi E2, chua xac nhan nen ngay duoi xe."
+QC63,L3,s01f29,7896,Car,34.57,,,,R-BFTS-04,yes,"Kiem bo sung theo audit. Nghi E2, chua xac nhan nen ngay duoi xe."
+QC64,L3,s01f29,8107,Truck,17.55,,,,R-BFTS-04,yes,"Kiem bo sung theo audit. Nghi E2, chua xac nhan nen ngay duoi xe."
+QC65,L5,s03f52,2534,Car,10.97,,,,R-BFTS-04,yes,"Kiem bo sung theo audit. Nghi E2, chua xac nhan nen ngay duoi xe."
