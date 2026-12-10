@@ -1,5 +1,17 @@
 # Tự đánh giá vòng 2 · BFTS
 
+## M2 · Phan Lê Hoàng Phúc
+
+Ở lượt tác giả L2, tôi đối chiếu ảnh camera và lát cắt LiDAR theo guideline v1. Tôi nâng đáy Cyclist `s01f55/9513` khoảng 0,30 m, giữ mặt trên và đủ 148 điểm trong hộp. Cờ `R_DAY` của hộp này hết sau khi chạy lại QC. Tôi bàn giao 61 hộp trên 6 frame cùng danh sách cờ còn mở. [QC L2 lượt tác giả](audit/r2_L2_T_qc.md)
+
+| Chỉ số | Vòng 1 | Mục tiêu | Vòng 2 |
+| --- | ---: | ---: | ---: |
+| Cờ script trên 10 cuboid ở lượt tác giả L2 | 3,81 (24/63) | ≤ 2,50 | 3,28 (20/61) |
+
+Hai vòng dùng cùng 6 frame L2, cùng Data-VF và cùng bộ luật `checks.py`. So với lượt tác giả vòng 1, chỉ số giảm 0,53 cờ trên 10 hộp (13,9%) và còn cao hơn mục tiêu 0,78 cờ trên 10 hộp. Bản K2 vòng 1 có 21 cờ trên 61 hộp trước lượt T vòng 2. Sau lượt M4 và M3, bản K2 vòng 2 còn 12 cờ trên 60 hộp. Kết quả K2 phản ánh công việc của cả chuỗi kiểm. [QC L2 lượt K2](audit/r2_L2_K2_qc.md)
+
+Ở L5 K1, tôi bật cờ che khuất cho 3 hộp có lan can che bánh hoặc thân dưới trên cam05/cam06 rồi bàn giao cho M1. Ở L1 K2, tôi giữ 73 hộp và ghi lại trường hợp đáy `s05f07/32` cần phân xử vì chưa thấy nền ngay dưới xe. [QC L5 K1](audit/r2_L5_K1_qc.md) · [QC L1 K2](audit/r2_L1_K2_qc.md)
+
 ## M3 · Nguyễn Thế Phách
 
 Ở lượt tác giả L3, tôi đối chiếu ảnh camera cùng frame và BEV, xác nhận và sửa 10 cờ che khuất. Hai vòng dùng cùng 6 frame, cùng cách tính và cùng bộ kiểm tra. [QC L3 vòng 2](audit/r2_L3_T_qc.md)
