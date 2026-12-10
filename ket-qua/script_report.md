@@ -17,7 +17,7 @@ Chạy trên **375 hộp gợi ý ở 30 frame**. Số hộp và số cờ theo 
 
 Ca ưu tiên kiểm trên L1 là `s02f15/p11`. Đáy hộp ở −1,50 m, cao hơn **0,38 m** so với mức nền ước lượng −1,88 m. Hình BEV và góc nhìn ngang cho thấy các điểm LiDAR phân bố lệch về một phía. Dùng Side, Front và camera để xác định mặt đường ngay dưới xe trước khi chỉnh đáy.
 
-Sau lượt tác giả L1, snapshot `r1_L1_T.csv` có **82 hộp và 39 cờ**, so với **88 hộp và 49 cờ** trước lượt sửa. Số cờ này phục vụ bàn giao K1. Ca `s05f00/55` cần kiểm kích thước xe tải và ca `s05f43/15` cần tách cụm điểm của các xe hai bánh đi sát nhau.
+Sau lượt tác giả L1, snapshot `r1_L1_T.csv` có **85 hộp và 38 cờ**, so với **88 hộp và 49 cờ** trước lượt sửa. M1 quét ảnh chiếu trên cả 6 frame, dùng ảnh từ hai camera và LiDAR để thêm 3 vật thiếu hộp (`s03f34/89`, `s03f34/90`, `s05f43/91`), chỉnh rộng và cao xe tải `s05f00/55`, và đổi `s05f43/15` sang `Cyclist` với hộp ôm cả người và xe. Khi kiểm K1, đối chiếu thêm chiều dài xe tải `s05f00/55` vì dữ liệu chủ yếu thấy đầu xe.
 
 ## Kiểm thử luật mới bằng ca tự tạo
 
