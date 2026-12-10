@@ -19,3 +19,13 @@ Chỉ số giảm 36% so với vòng 1 và cao hơn mục tiêu 0,02 cờ trên 
 | Cờ script trên 10 cuboid ở lượt tác giả L4 | 4,71 (41/87) | ≤ 3,00 | 2,99 (26/87) |
 
 Chỉ số giảm **36,5%** so với vòng 1 và **đạt 100% mục tiêu** (`(2,99 − 4,71) / (3,00 − 4,71) = 1,00`). Toàn bộ 11 cờ `R_DAY` và `R_SIZE` đã về `0`; 26 cờ còn mở đều là `R_CENTER` trên mặt xe quay về cảm biến, giữ nguyên tâm và chuyển K1 (`M1`) đối chiếu thêm trên camera. Ở lượt K1 của L2 vòng 2, tôi kiểm 61 hộp bằng ảnh chiếu camera + LiDAR, xóa 1 hộp ma (`s01f55/9508`), sửa 2 hộp (`9677`, `9684`) và bật `occluded` cho 7 hộp, giảm cờ từ `3,28` xuống `2,00` cờ/10 hộp. [Audit L2 K1](audit/r2_L2_K1.csv)
+
+## M5 · Nguyễn Huy Vượng
+
+Ở lượt tác giả L5 vòng 2, tôi nhận bản `r1_L5_K2.csv` (77 hộp), chạy cổng QC `checks.py` và rà các cờ còn mở theo guideline v1. Ở lượt K1 của L3 vòng 2, tôi rà `r2_L3_T.csv` (53 hộp, 16 cờ) và ghi rõ lý do giữ/chờ phân xử cho 4 cờ đáy và 12 cờ tâm để bàn giao K2 (`M4`). [QC L5 vòng 2](audit/r2_L5_T_qc.md) · [QC L3 K1 vòng 2](audit/r2_L3_K1_qc.md)
+
+| Chỉ số | Vòng 1 | Mục tiêu | Vòng 2 |
+| --- | ---: | ---: | ---: |
+| Cờ script trên 10 cuboid ở lượt tác giả L5 | 3,51 (26/74) | ≤ 2,50 | 3,12 (24/77) |
+
+Hai vòng đo trên cùng 6 frame L5, cùng Data-VF và cùng bộ luật `checks.py`. Chỉ số giảm từ 3,51 xuống 3,12 cờ/10 hộp (đạt 38,6% khoảng tiến tới mục tiêu ≤ 2,50), trong đó đã không còn cờ `R_AXIS`, `R_SIZE`, `R_PTS`, `R_DUPLICATE`; 1 cờ `R_DAY` (`s03f52/2534` bị dải cây che thân dưới) và 23 cờ `R_CENTER` (lệch phân bố điểm do quét 1 mặt) được giữ lại có ghi chú để K1 (`M2`) rà tiếp.
